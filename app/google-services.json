@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "22070778078",
+    "firebase_url": "https://minisocial-21f55-default-rtdb.firebaseio.com",
+    "project_id": "minisocial-21f55",
+    "storage_bucket": "minisocial-21f55.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:22070778078:android:b578c73b5ed9b372f48a4f",
+        "android_client_info": {
+          "package_name": "com.example.minisocial"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-vtnQPdi3k37jjuRg5zTSQbUpa4xTVxw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

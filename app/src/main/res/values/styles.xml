@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">#6A4C93</item>
+        <item name="colorPrimaryVariant">#4E3670</item>
+        <item name="colorPrimaryDark">#4E3670</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#E76F9A</item>
+        <item name="colorAccent">#E76F9A</item>
+        <item name="android:windowBackground">@drawable/app_background</item>
+        <item name="shapeAppearanceSmallComponent">@style/RoundedShape</item>
+    </style>
+
+    <style name="RoundedShape" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+</resources>
